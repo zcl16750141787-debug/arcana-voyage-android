@@ -1,11 +1,11 @@
-# 星渡 · 塔罗剧场 v1.4.1
+# 星渡 · 塔罗剧场 v1.4.2
 
-[下载安卓版](https://github.com/zcl16750141787-debug/arcana-voyage-android/releases/download/v1.4.1/ArcanaVoyage-1.4.1.apk)
+[下载安卓版](https://github.com/zcl16750141787-debug/arcana-voyage-android/releases/download/v1.4.2/ArcanaVoyage-1.4.2.apk)
 
-标题、「开始演出」、「继续演出」和其他菜单按钮统一放在剧场插画左侧的暗色区域。宽屏和较高的横屏会根据可用空间调整菜单位置，并保留插画的舞台边框。
+节目按「小型演出 → 中型演出 → 大型演出 → 终场对演」推进。前三场可以取消，具体补偿显示在当前卡片的「取消演出」按钮旁。终场对演的规则显示在下方。
 
-支持 Android 7.0 及以上的 ARM64、x86_64 设备。可覆盖安装，继续使用现有存档。
+支持 Android 7.0 及以上的 ARM64、x86_64 设备。可覆盖安装并继续旧档。
 
-SHA-256 `8e91d16ceaca658530d7161da74cbb9841faa20953a6c30a3f464d24feb891c8`
+SHA-256 `cc7becc1e0461ebb4212ae1aad315d67b3a2f249204a1014b8029d83d02a13e7`
 
 [历史版本](https://github.com/zcl16750141787-debug/arcana-voyage-android/releases) · [Godot Engine](https://godotengine.org/license/)
